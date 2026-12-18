@@ -65,8 +65,3 @@ Images are resized to 512×512; each prompt is a short caption of its image.
 The code is released under the [MIT License](LICENSE). The bundled AFHQ images are under CC BY-NC 4.0
 (see [data/afhq/README.md](data/afhq/README.md)), and the Stable Diffusion 2.1 weights under the
 CreativeML Open RAIL++-M License. The teaser shows DNPMorph results on an AFHQ pair and a MorphBench pair.
-
-## Acknowledgements
-
-The diffusion pipeline wrapper builds on the code of
-[Probability Density Geodesics in Image Diffusion Latent Space](https://arxiv.org/abs/2504.06675) (Yu et al., CVPR 2025).
