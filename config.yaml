@@ -1,0 +1,28 @@
+# DNPMorph main setting, DNPMorph-150 (paper Sec. 5.1 and App. C). Backbone: Stable Diffusion 2.1-base,
+# 50-step DDIM, 512x512, 17 frames (fixed in dnpmorph.py).
+seed: 42
+
+# Textual inversion of each endpoint (AdamW).
+ti_steps: 500
+ti_lr: 0.005
+ti_batch_size: 2
+
+# Objective (Eq. 12): LPIPS (AlexNet) path length + DINOv2-base (224x224) path length + PDV.
+lambda_lpips: 0.5
+lambda_dino: 0.5
+pdv_weight: 0.1        # effective PDV weight = pdv_weight / pdv_scale = 3.33 (reported as 3 in the paper)
+pdv_scale: 0.03
+
+# Optimization: Adam on the surrogate direction (Eq. 6), coarse-to-fine.
+lr: 0.01
+sparse_steps: 100      # frames {4, 8, 12}
+dense_steps: 150       # frames 1..15; 150 = DNPMorph-150, 50 = DNPMorph-50
+lr_patience: 12        # no improvement for 12 steps -> restore the best iterate and multiply lr by 0.1
+lr_decay_factor: 0.1
+lr_max_decays: 1       # at most one decay (lr 0.01 -> 0.001); 0 = unlimited
+
+# Batching (memory/speed only).
+diffusion_batch_size: 17
+decode_batch_size: 4
+lpips_pair_batch_size: 4
+dino_pair_batch_size: 4
