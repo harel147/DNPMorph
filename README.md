@@ -22,8 +22,7 @@ conda activate dnpmorph
 pip install -r requirements.txt
 ```
 
-A CUDA GPU with at least 40 GB of memory is required (peak 35.9 GB). The Stable Diffusion 2.1-base (from a pinned
-mirror, as the original repository is no longer available), DINOv2 and LPIPS weights are downloaded on the first run.
+A CUDA GPU with at least 40 GB of memory is required. The Stable Diffusion 2.1-base, DINOv2 and LPIPS weights are downloaded on the first run.
 
 ## Quick start
 
@@ -32,8 +31,7 @@ bash run.sh
 ```
 
 This morphs the two bundled AFHQ pairs in `data/afhq` and writes the 17 frames (`frame_000.png` … `frame_016.png`;
-the first and last are the inputs) and a `strip.png` of each morph to `results/`. One pair takes about 45 minutes on
-an A100.
+the first and last are the inputs) and a `strip.png` of each morph to `results/`.
 
 ## Your own images
 
@@ -47,7 +45,7 @@ Images are resized to 512×512; each prompt is a short caption of its image.
 ## Settings
 
 `config.yaml` contains the main setting of the paper, DNPMorph-150 (150 dense-stage steps).
-`--dense_steps 50` gives DNPMorph-50 (about 20 minutes per pair).
+`--dense_steps 50` gives DNPMorph-50.
 
 ## Citation
 
