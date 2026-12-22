@@ -5,7 +5,7 @@
 Harel Mendelman<sup>†</sup>, Or Ronai<sup>†</sup>, Ronen Talmon, Tomer Michaeli  
 Viterbi Faculty of Electrical and Computer Engineering, Technion · <sup>†</sup> Equal contribution
 
-[Project page](https://orronai.github.io/DNPMorph/) · [Paper](<<TODO_PAPER_URL>>) · [arXiv](<<TODO_ARXIV_URL>>)
+[Project page](https://orronai.github.io/DNPMorph/) · [Paper](https://arxiv.org/abs/2612.33102)
 
 ![DNPMorph teaser](assets/teaser.jpg)
 
